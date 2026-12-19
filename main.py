@@ -16,8 +16,8 @@ from telegram.request import HTTPXRequest
 
 # ==================== CONFIGURATION SECTION  ====================
 
-BOT_TOKEN = "8690645808:AAGR9W5KzsKk14xCsYYZ8aeNkIXux_75jdo"
-ADMINS = [8216085439]
+BOT_TOKEN = "9062902067:AAELK42tgqLhU-X2uLVJpopts2Si5ImDGEo"
+ADMINS = [9038782142]
 
 # ডাটা ফাইল নির্দেশিকা
 USER_DATA_FILE = "users.json"
@@ -31,7 +31,7 @@ ACTIVE_NUMBERS_FILE = "active_numbers.json"
 MANUAL_RANGES_FILE = "manual_ranges.json"
 
 DEFAULT_SETTINGS = {
-    "api_key": "3e725522f5759b8212776aed6c615f1a6f1da525",
+    "api_key": "3afee502e0fff0486d0b6e8320147c82",
     "base_url": "https://axnumberserver.shop/number/api",
     "otp_group_id": "-1004372443286",  # অ্যাডমিন প্যানেল থেকে ডাইনামিক পরিবর্তনযোগ্য
     "welcome_message": "⚡ <b>NUMBER BOT SYSTEM</b> ⚡\n━━━━━━━━━━━━━━━━━━━━━━━━\n<b>স্ট্যান্ট ওটিপি রিসিভ করা শুরু করুন!</b>\n━━━━━━━━━━━━━━━━━━━━━━━━",
